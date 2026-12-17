@@ -33,4 +33,4 @@ Languages: Polish (native), English (C1, Cambridge C1 Advanced).
 ### Contact
 
 - kuba.pwl333@gmail.com
-- [LinkedIn](https://www.linkedin.com/in/jakub-pawlikowski-105b1039b/)
+
