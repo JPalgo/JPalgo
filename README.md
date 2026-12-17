@@ -1,8 +1,5 @@
 ## Hi, I'm Jakub
 
-I study Applied Computer Science at the Jagiellonian University in Kraków (2nd year). I'm also a co-founder and the lead developer of HoodCraft, a Minecraft network where I work on the plugins, launcher, website and analytics. On the side I do freelance projects for companies.
-
-I'm looking for an internship or a junior developer role, remote (Poland/EU) or hybrid in Kraków.
 
 ### Projects
 
